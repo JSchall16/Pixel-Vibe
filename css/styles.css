@@ -363,3 +363,68 @@ background-color: rgba(255, 255, 255, 0.12);
     height: 100%;
     border: 0;
 }
+
+/* This only applies to the Contact page */
+#main.full-width {
+    width: 900px;           /* Spans the full width of your 930px container */
+    float: none;            /* Removes the side-by-side float */
+    margin: 0 auto;         /* Centers the section */
+    border-right: none;     /* REMOVES THE BLUE LINE */
+    border-left: none;      /* Removes the gray line */
+    background-image: none; /* Removes the ricepaper texture if desired */
+    padding: 40px 0;        /* Adds some vertical space */
+}
+
+/* Styles the "Contact Us" box to match your Detailing box style */
+.form-center-wrapper {
+    width: 550px;           /* Adjust this to make the black box wider or thinner */
+    margin: 0 auto;         /* Centers the box within the page */
+    background-color: rgba(0, 0, 0, 0.6); /* Dark transparent background */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    text-indent: 0;         /* Fixes the alignment from the global #main style */
+}
+
+/* Ensures form inputs don't stretch outside the black box */
+.contact-form-transparent .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.contact-form-transparent input, 
+.contact-form-transparent select, 
+.contact-form-transparent textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: none;
+    box-sizing: border-box; /* Critical for keeping inputs inside the box */
+}
+
+
+/* This applies specifically to the Contact page container */
+#main.full-width {
+    width: 900px;           /* Adjusted to fit inside your 930px container */
+    float: none;            /* Removes side-by-side float */
+    margin: 0 auto;         /* Centers the section */
+    
+    /* REMOVES THE LINES */
+    border-right: none !important;  /* Force removes the blue line */
+    border-left: none !important;   /* Force removes the gray line */
+    
+    background-image: none; /* Removes the ricepaper texture */
+    padding: 40px 0;        /* Adds vertical spacing */
+    text-indent: 0;         /* Fixes alignment for form text */
+}
+
+/* Ensure the outer wrapper is consistent */
+#wrapper {
+    width: 930px;
+    margin: 0 auto 10px auto;
+    border: 2px solid rgb(60, 60, 60); /* This provides the outline on BOTH sides */
+    border-radius: 25px; 
+    overflow: hidden; /* Keeps the internal content from spilling over the rounded corners */
+}
+
